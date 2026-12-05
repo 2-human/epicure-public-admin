@@ -1,0 +1,12 @@
+/* Epicure admin: the few shapes the chassis has no part for. Colours come from the config tokens. */
+.switch { display: flex; gap: 16px; align-items: flex-start; justify-content: space-between; border: 1px solid var(--hub-line);
+  border-radius: 10px; padding: 14px 16px; margin: 0 0 12px; }
+.switch h3 { margin: 0 0 4px; }
+.switch p { margin: 0; color: var(--hub-mute); max-width: 60ch; }
+.switch .btn { flex: none; }
+.chip.ok { background: var(--hub-ok-bg); color: var(--hub-ok); }
+.chip.bad { background: var(--hub-bad-bg); color: var(--hub-bad); }
+.note { color: var(--hub-mute); }
+.note.bad { color: var(--hub-bad); }
+.graphopen .nodeid { font: inherit; width: 100%; max-width: 360px; padding: 6px 9px; border: 1px solid var(--hub-line); border-radius: 7px; }
+.raw { white-space: pre-wrap; word-break: break-word; font-size: 12px; background: var(--hub-soft); padding: 10px; border-radius: 6px; }
